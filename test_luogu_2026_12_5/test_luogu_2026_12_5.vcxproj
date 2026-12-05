@@ -139,7 +139,11 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="AT_abc394_d .cpp" />
+    <ClCompile Include="P5727 .cpp" />
     <ClCompile Include="R313951339.cpp" />
+    <ClCompile Include="R313966783.cpp" />
+    <ClCompile Include="R313967862.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

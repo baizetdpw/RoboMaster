@@ -18,5 +18,17 @@
     <ClCompile Include="R313951339.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="R313966783.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="R313967862.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="P5727 .cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="AT_abc394_d .cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
