@@ -1,0 +1,33 @@
+# Visual Studio build artifacts
+x64/
+x86/
+Debug/
+Release/
+.vs/
+*.vcxproj.user
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.db
+*.opendb
+
+# CMake / MSBuild intermediate output
+out/
+build/
+obj/
+bin/
+
+# Test harness intermediate folders (e.g. test_luo.<hash>)
+test_luo.*/
+
+# Compiled objects
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.log
