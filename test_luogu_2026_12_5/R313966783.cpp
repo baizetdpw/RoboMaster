@@ -7,7 +7,6 @@
 using namespace std;
 
 int main() {
-    // 优化输入输出流速度
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
@@ -19,7 +18,6 @@ int main() {
         cin >> a[i];
     }
 
-    // 如果只有1个数，最长连号肯定是1
     if (n == 1) {
         cout << 1 << "\n";
         return 0;
@@ -29,15 +27,12 @@ int main() {
     int current_len = 1;
 
     for (int i = 1; i < n; ++i) {
-        // 如果后一个数恰好比前一个数大1
         if (a[i] == a[i - 1] + 1) {
             current_len++;
         }
         else {
-            // 连号中断，重置当前长度
             current_len = 1;
         }
-        // 更新最大长度
         max_len = max(max_len, current_len);
     }
 
